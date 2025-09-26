@@ -1,0 +1,1 @@
+This is a nlp web application development using flask and hitting api to get the result 

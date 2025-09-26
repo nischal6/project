@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> NLP APP | NER Page</title>
+</head>
+<body>
+
+    <form action="perform_semantic", method="post">   
+        <label>Type your text here</label><br>
+        <textarea name="semantic_wala_text"></textarea><br>
+        <input type="submit" value="Perform Semantic Analysis" >
+    </form>
+
+    
+    {% if response %}
+        {% for key,value in response['scored_labels'][0].items(): %}
+             <p>{{ key }} ==>  {{ value }}</p>
+        {% endfor %}
+    {% endif %}
+
+    
+</body>
+</html>

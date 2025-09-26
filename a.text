@@ -1,0 +1,48 @@
+apilayer.com (nischal666666@gmail.com) == UZXcLo3hXEzQK9SlxMrXSwkZrQOIqoxI  Sementic Analysis
+
+
+-------------------------------------------------------------------------------------------------------------------------
+nlpcloud.com (nischal666666@gmail.com) == c1599af5d9a7b2e83094ebb21f23ad839cc3bf14 Semantic Analysis
+
+Models and their use 
+- llama-3-1-405b: For sentiment analysis and emotion analysis. It natively understands the following languages: English, German, French, Italian, Portuguese, Hindi, Spanish, and Thai.
+- finetuned-llama-3-70b: For sentiment analysis and emotion analysis. It natively understands the following languages: Albanian, Arabic, Armenian, Awadhi, Azerbaijani, Bashkir, Basque, Belarusian, Bengali, Bhojpuri, Bosnian, Brazilian Portuguese, Bulgarian, Cantonese (Yue), Catalan, Chhattisgarhi, Chinese, Croatian, Czech, Danish, Dogri, Dutch, English, Estonian, Faroese, Finnish, French, Galician, Georgian, German, Greek, Gujarati, Haryanvi, Hindi, Hungarian, Indonesian, Irish, Italian, Japanese, Javanese, Kannada, Kashmiri, Kazakh, Konkani, Korean, Kyrgyz, Latvian, Lithuanian, Macedonian, Maithili, Malay, Maltese, Mandarin, Mandarin Chinese, Marathi, Marwari, Min Nan, Moldovan, Mongolian, Montenegrin, Nepali, Norwegian, Oriya, Pashto, Persian (Farsi), Polish, Portuguese, Punjabi, Rajasthani, Romanian, Russian, Sanskrit, Santali, Serbian, Sindhi, Sinhala, Slovak, Slovene, Slovenian, Spanish, Swahili, Swedish, Tajik, Tamil, Tatar, Telugu, Thai, Turkish, Turkmen, Ukrainian, Urdu, Uzbek, Vietnamese, Welsh, and Wu.
+- chatdolphin: For sentiment analysis and emotion analysis. It works best in English.
+- dolphin-yi-34b: For sentiment analysis and emotion analysis. It works best in English.
+- dolphin-mixtral-8x7b: For sentiment analysis and emotion analysis. It works best in English.
+- distilbert-base-uncased-finetuned-sst-2-english: for sentiment analysis only. It only works in English.
+- distilbert-base-uncased-emotion: for emotion analysis only. It only works in English.
+
+Model	                                                         Max Input Size           Use
+Llama 3.1 405B	                                                 128,000 tokens           sentiment analysis and emotion analysis
+Fine-tuned LLaMA 3.3 70B	                                     128,000 tokens           sentiment analysis and emotion analysis
+ChatDolphin	                                                     8192 tokens              sentiment analysis and emotion analysis
+Dolphin Yi 34B	                                                 8192 tokens              sentiment analysis and emotion analysis         
+Dolphin Mixtral 8x7B	                                         8192 tokens              sentiment analysis and emotion analysis
+Distilbert Base Uncased Finetuned SST-2 English	                 512 tokens               sentiment analysis only
+Distilbert Base Emotion	                                         512 tokens               emotion analysis only
+
+
+Example
+import nlpcloud
+client = nlpcloud.Client("model_name","your-api-key-here" ,"token") ##token is not necessary for your purpose ignore
+# Returns a json object.
+client.sentiment("Most AI providers can be unneccesarily complex, but I love NLP Cloud's simplicity", target="NLP Cloud")
+
+output
+{
+  "scored_labels":[
+    {
+      "label":"POSITIVE",
+      "score":1
+    },
+    {
+      "label":"love",
+      "score":1
+    }
+  ]
+}
+-------------------------------------------------------------------------------------------------------------------------
+
+
+rapidapi.com
